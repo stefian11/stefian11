@@ -10,7 +10,7 @@ Engineer and founder. I build software that has to be right: tools that read rea
 
 **[Ofrema](https://ofrema.com)**: software for companies that bid on government contracts. Live, with paying clients.
 
-**Heat-meter software**: a Windows application that reads building heat meters from several makers over M-Bus, the European meter standard. In field testing.
+**Metering software**: a Windows application that reads building meters. In field testing.
 
 ### Engineering
 
